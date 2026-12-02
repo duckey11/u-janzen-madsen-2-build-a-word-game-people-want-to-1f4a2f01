@@ -25,7 +25,7 @@ function renderChainStrip(game) {
   const strip = $('chain-strip');
   strip.innerHTML = '';
   if (game.chain.length === 0) {
-    strip.textContent = 'No words yet — any word starts the chain.';
+    strip.textContent = 'No words yet — any word kicks off the chain.';
     return;
   }
   game.chain.forEach((word, i) => {
